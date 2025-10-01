@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# VS / Rider / IDE settings
+.vs/
+*.vscode/
+
+# MonoGame content cache
+Content/obj/
+
+# Temporary / logs
+*.log
+*.tmp
+
+# Environment files (optional)
+.env
